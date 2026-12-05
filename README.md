@@ -4,14 +4,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-0.1.1-blue" alt="version 0.1.1">
-  <a href="https://trychert.com/facetime"><img src="https://img.shields.io/badge/Chert-Website-black" alt="Chert Website"></a>
+  <a href="https://chert.dev/facetime"><img src="https://img.shields.io/badge/Chert-Website-black" alt="Chert Website"></a>
   <a href="https://www.ycombinator.com/companies/chert"><img src="https://img.shields.io/badge/Y%20Combinator-Spring%202026-ff6600" alt="Y Combinator Spring 2026"></a>
 </p>
 
 Chert FaceTime Opensource lets any builder put their AI agent on a live FaceTime call with a simple CLI/SDK. You own the agent's code, personality, voice, model, and avatar, and run it locally or deploy it yourself through services such as LiveKit. The connector runs on your computer and carries audio and video between FaceTime and a LiveKit room. It starts the connection without requiring you to build or host your agent through Chert.
 
 > [!NOTE]
-> For managed outbound calling, incoming call monitoring and acceptance, and media bridging through an API, use [Chert's managed FaceTime service](https://trychert.com/facetime).
+> This connector joins an existing FaceTime link in Chrome after the host admits the guest. To place or receive calls from your backend on a provisioned line, see the [Chert FaceTime API](https://chert.dev/facetime) and its [LiveKit quickstart](https://docs.trychert.com/facetime/quickstart). Chert operates the line and bridge, and you can keep your own agent and LiveKit room.
 
 ## Demo
 
